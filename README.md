@@ -55,8 +55,8 @@ rading_bot/
 ## 1. Clone the Repository
 
 ```bash
-git clone <your-github-link>
-cd trading_bot
+git clone https://github.com/Kirtiraj67/binance-futures-trading-bot
+cd binance-futures-trading-bot
 2. Install Required Packages
 
 Install all dependencies using:
